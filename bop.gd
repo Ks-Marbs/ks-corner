@@ -1,7 +1,7 @@
 extends NinePatchRect
 var on := false
 var mouse_on := false
-
+var last_pos = Vector2.ONE
 func _on_mouse_exited():
 	$RichTextLabel.modulate = Color(1.0, 1.0, 1.0, 1.0)
 	if not on:
@@ -12,10 +12,19 @@ func _on_mouse_exited():
 	mouse_on = false
 
 func _on_mouse_entered():
-	$RichTextLabel.modulate = Color(0.22, 0.22, 0.22, 1.0)
-	mouse_on = true
+		mouse_on = true
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	if !(OS.has_feature("web_android") or OS.has_feature("web_ios")):
+		match str(self.name)[0]:
+			"1":
+				last_pos = (Vector2(320,0)*Global.wa - Vector2(40,0))
+			"2":
+				last_pos = (Vector2(610,0)*Global.wa - Vector2(70,0))
+			"3":
+				last_pos = (Vector2(900,0)*Global.wa - Vector2(90,0))
+	else:
+		last_pos = (Vector2(0,int(str(self.name)[0])-0.3)*240)
 	pass # Replace with function body.
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -31,7 +40,7 @@ func _process(delta: float) -> void:
 				j.self_modulate = self_modulate
 				j.get_node("t").self_modulate = Color(1,1,1,1)
 			else: 
-				j.position += (Vector2(0,0)-j.position)/15.0
+				j.position += (Vector2(0,-200)-j.position)/45.0
 			j.size = (size-Vector2(28,0))*Vector2(1.0,Global.wa[0])
 		match str(self.name)[0]:
 			"1":
@@ -74,4 +83,7 @@ func _process(delta: float) -> void:
 			for i in range(1,get_child_count()):
 				if get_child(i).mouse_on: a = false
 			if a:Global.page = int(str(self.name)[0])
+			
+	if position > last_pos and mouse_on:
+		$RichTextLabel.modulate = Color(0.22, 0.22, 0.22, 1.0)
 	pass

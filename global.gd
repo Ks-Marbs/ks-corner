@@ -22,6 +22,13 @@ Don't except anything too serious, all in here is made for fun!
 Made in Godot [img=36emx36em]res://icon.svg[/img]
 
 
+How to use the site:
+There's three parts: Games, Series and Math
+On them, you'll see a list and a small explanation, you may click a title for a full page, it will load if such page exists
+On PC, there are some easter eggs around some pages, find them by hovering your mouse (They work on phone but are impossible to find unless you know how)
+
+
+
 About me:
 
 My name is Ks! Well, my internet name is Ks
@@ -84,7 +91,7 @@ also made in Godot!
 Currently in progress
 Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://github.com/Ks-Marbs/rhythm-game]Click me![/url][/color][/wave]
 [/cell]
-[table=3,center,center]
+
 [cell]
 [b][url=1c06]Lavender\'s Home[/url][/b]
 Collab with Seni foxy!
@@ -96,6 +103,19 @@ Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://githu
 [cell]
 [img=256emx256em]res://images/LH.png[/img]
 [/cell]
+
+[cell]
+[img=256emx256em]res://images/a0.png[/img]
+[/cell]
+[cell]  [/cell]
+[cell]
+[b][url=1c07]AntCade[/url][/b]
+Made for the Jame Gam Game Jam
+Team of 5 brazilians 
+everything's in Godot!
+Play here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://renan-g.itch.io/antcade]Click me![/url][/color][/wave]
+[/cell]
+
 [/table]
 
 ",
@@ -107,7 +127,7 @@ Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://githu
 
 [table=1,center,center]
 [cell]
-[b]The amazing marble race[/b]
+[b][url=1c08]The amazing marble race[/url][/b]
 First ever series 
 (and only one i actually completed, oof)
 It's a marble race, thats it
@@ -122,7 +142,7 @@ S2:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/pl
 [cell]  [/cell]
 [cell]  [/cell]
 [cell]
-[b]100 Lives Marble Race[/b]
+[b][url=1c09]100 Lives Marble Race[/url][/b]
 Made like...4 years ago?
 Never completed it...
 Maybe I should one day
@@ -135,7 +155,7 @@ Watch here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtub
 [cell]  [/cell]
 [cell]  [/cell]
 [cell]
-[b]Algicosathlon[/b]
+[b][url=1c10]Algicosathlon[/url][/b]
 To be rebooted
 Its way too old T-T
 Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/playlist?list=PLaefg6KsKPQEZb6F5BPx3JUm7hd2vqbRj&si=P4TwMIcXRnNb7afV]Click me![/url][/color][/wave]
@@ -153,7 +173,7 @@ Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtu
 [b]Math is super cool, if you actually see what's happening and not just numbers![/b]
 Math can be divided into 5 main categories (mostly)
 
-[i]1 - Algebra[/i]
+[i]1 - [url=1c11]Algebra[/url][/i]
 x,y,z,k,n,m,l, just a ton of letters
 it's the main backbone of math when it comes to proofs and writing, but it can be scary as it gets really abstract[left]		Main topics:
 	-Equations
@@ -164,7 +184,7 @@ it's the main backbone of math when it comes to proofs and writing, but it can b
 	-Means
 	-more to be added when we add it
 [/left]
-[i]2 - Combinatorics[/i]
+[i]2 - [url=1c12]Combinatorics[/url][/i]
 Used for the number\'s most important job, Counting
 It is used to count stuff in groups and quickly[left]		Main topics:
 	-And & or rules
@@ -175,7 +195,7 @@ It is used to count stuff in groups and quickly[left]		Main topics:
 	-Game Theory
 	-more to be added when we add it
 [/left]
-[i]3 - Geometry[/i]
+[i]3 - [url=1c13]Geometry[/url][/i]
 Super important for artists and CS people, uses a ton of infinites, and some consider it the base of math.[left]		Main topics:
 	-Points, Lines and Planes
 	-Angles
@@ -185,7 +205,7 @@ Super important for artists and CS people, uses a ton of infinites, and some con
 	-Trigonometry
 	-more to be added when we add it
 [/left]
-[i]4 - Number Theory[/i]
+[i]4 - [url=1c14]Number Theory[/url][/i]
 Fractions dont exist here :0 Focuses on Naturals but sometimes there's Integers[left]		Main topics:
 	-Divisibility
 	-Primes and Composites
@@ -195,7 +215,7 @@ Fractions dont exist here :0 Focuses on Naturals but sometimes there's Integers[
 	-Euler's totient function
 	-more to be added when we add it
 [/left]
-[i]5 - Logic[/i]
+[i]5 - [url=1c15]Logic[/url][/i]
 What do you mean math without numbers? We're doing math with statements now?[left]		Main topics:
 	-Propositions
 	-Not, And, Or, Xor
@@ -282,24 +302,24 @@ Made this purely for my love for rhythm games, and rhythm game artists! Some ins
 
 
 ",
-"[i]Lavender'[wave amp=10.0 freq=0.2 connected=0]s[/wave] Home[/i]
+"[i]Lavender'[wave amp=25.0 freq=0.5 connected=0]s[/wave] Home[/i]
 
-[b]Fun f[wave amp=10.0 freq=0.2 connected=0]a[/wave]ct: [url=1d]Lavender[/url] exists[/b]
+[b]Fun f[wave amp=25.0 freq=0.5 connected=0]a[/wave]ct: [url=1d][color=C491FF]Lavender[/color][/url] exists[/b]
 
-This game is being done with [url=https://www.youtube.com/@senifoxy]Seni [wave amp=10.0 freq=0.2 connected=0]F[/wave]oxy[/url] [img=64em]res://images/sen.png[/img]
+This game is being done with [url=https://www.youtube.com/@senifoxy]Seni [wave amp=25.0 freq=0.5 connected=0]F[/wave]oxy[/url] [img=64em]res://images/sen.png[/img]
 
-You follow Lavend[wave amp=10.0 freq=0.2 connected=0]e[/wave]r, knife collector and daughter of a famous singer through their life, until [Game part not unlocked yet]
+You follow Lavend[wave amp=25.0 freq=0.5 connected=0]e[/wave]r, knife collector and daughter of a famous singer through their life, until [Game part not unlocked yet]
 [left]
 		Characters:
 [table=2,center,left]
-	[cell][img=128em]res://images/lavicon15.png[/img] - [/cell][cell] [wave amp=10.0 freq=0.2 connected=0]L[/wave]avender:
-Protagonist, shy but social, will stab you if n[wave amp=10.0 freq=0.2 connected=0]e[/wave]eded [/cell]
+	[cell][img=128em]res://images/lavicon15.png[/img] - [/cell][cell] [wave amp=25.0 freq=0.5 connected=0]L[/wave]avender:
+Protagonist, shy but social, will stab you if n[wave amp=25.0 freq=0.5 connected=0]e[/wave]eded [/cell]
 	[cell][img=128em]res://images/petalicon0.png[/img] - [/cell][cell] Petal:
-Pretty, Perfec[wave amp=10.0 freq=0.2 connected=0]t[/wave]ionist, Parental, Polished [/cell]
-	[cell][img=128em]res://images/wbicon5.png[/img] - [/cell][cell] Win[wave amp=10.0 freq=0.2 connected=0]t[/wave]erblush:
-Sings ever better, says rules are ov[wave amp=10.0 freq=0.2 connected=0]e[/wave]rrated, and will punch you at will [/cell]
+Pretty, Perfec[wave amp=25.0 freq=0.5 connected=0]t[/wave]ionist, Parental, Polished [/cell]
+	[cell][img=128em]res://images/wbicon5.png[/img] - [/cell][cell] Win[wave amp=25.0 freq=0.5 connected=0]t[/wave]erblush:
+Sings ever better, says rules are ov[wave amp=25.0 freq=0.5 connected=0]e[/wave]rrated, and will punch you at will [/cell]
 	[cell][img=128em]res://images/soapicon4.png[/img] - [/cell][cell] Soap:
-Soft, composed, and mostly helpful, only male in house [wave amp=10.0 freq=0.2 connected=0]r[/wave]ight now [/cell][/table]
+Soft, composed, and mostly helpful, only male in house [wave amp=25.0 freq=0.5 connected=0]r[/wave]ight now [/cell][/table]
 
 
 [/left]
@@ -311,9 +331,171 @@ Soft, composed, and mostly helpful, only male in house [wave amp=10.0 freq=0.2 c
 
 
 
+
+
+
 "
 
-,"7","8","9","10"
+,"[i]AntCade[/i]
+
+[b]This was my first game on a Game Jam![/b]
+
+We began his game after finding each other, as all 5 of us are Brazilian, so we wanted to make a smol team
+
+You are a smol ant [img=32em]res://images/ant.png[/img] on an arcade, and want to play their games!
+[left]
+		All minigames:
+
+	Pong: Play against the CPU and score 3/5 goals first to win
+
+	Meriu: Skip the barrels thrown by Konkey Dong and tag him to win
+
+	Snek: Eat yellow blockies without hitting yourself or the grass, get loooooooong to win
+
+	Breakout: Break all blocks on screen by bouncing a ball tto win
+
+	Quiz: Get a score over the biggest multiple of 7 smaller than the question amount to win!
+
+[/left]
+
+
+[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://ks-marbs.github.io/room_sokoban/]PLAY HERE![/url][/color][/wave]
+
+Btw those are in-code names for the games 
+
+
+[img=360em]res://images/a1.png[/img]  [img=360em]res://images/a2.png[/img]  [img=360em]res://images/a3.png[/img]
+
+
+"
+,"[i]The Amazing Marble Race[/i]
+
+[b]Oh dear this is so old[/b]
+
+This was my first ever series, mae due to my love for Marble Races, surprisingly, was also when I began to learn about coding, as Algodoo has a simple thyme based language
+
+There is still a small plan on making a season 3, but that would be after I get all the other projects done
+
+
+
+[img=360emx204em]res://images/AMR1.jpg[/img]  [img=360emx204em]res://images/AMR2.jpg[/img]
+
+
+
+Season 1:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/playlist?list=PLaefg6KsKPQGoE0bUZSxaixYdwf9EODfy&si=748m1PlnaDNFTdms]Watch here![/url][/color][/wave]
+Season 2:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/playlist?list=PLaefg6KsKPQFg1SVBTMDz8UmbGJG1K9mQ&si=UgjmT1LA0O3cNLue]Watch here![/url][/color][/wave]
+
+
+
+","[i]100 Lives Marble Race[/i]
+
+[b]Unfinished[/b]
+
+
+This was made like, 4 years ago, when a collab among algotubers was made
+I never completed it, mostly after I lost my old pc
+I would totally finish this, but I don't see enough want for that series
+
+
+
+[img=360emx204em]res://images/LMR.jpg[/img]
+
+
+
+Watch here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/playlist?list=PLaefg6KsKPQG3O65eZUNbvwSEtgMsXxIB&si=1LjwjWk6yLWzObyV]Click me![/url][/color][/wave]
+
+
+
+
+
+","[i]Algicosathlon[/i]
+
+[b]To be rebooted[/b]
+
+It was supposed to have some lore and stuff, but honestly I was not ready for it at the time, I want to reboot it one day when I'm better at counting stories
+
+
+
+[img=360emx204em]res://images/A.jpg[/img]
+
+
+
+Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/playlist?list=PLaefg6KsKPQEZb6F5BPx3JUm7hd2vqbRj&si=P4TwMIcXRnNb7afV]Click me![/url][/color][/wave]
+
+
+
+
+
+
+
+","[i]Algebra[/i]
+
+[b]Welcome, to the land of letters![/b]
+
+Before we begin, let's understand why we use letters in math
+[left]
+Let's say you were bored one evening and began testing some math calculations in boredom, you notice that when you add two odd numbers, you get an even number.
+Now, you could list all infinite odd numbers and add them in pairs to pairs to prove they get even.
+or... you could say that a letter (variable) can represent any number, and to show they're odd, you could put them as 2a+1 and 2b+1,
+Adding 2a+1+2b+a gives 2a+2b+2 which is 2(a+b+1), and since 2 divides it, it's even, no matter the a nor b
+Congrats! You proved something quickly that without much work, but letting all numbers act as one!
+
+In case you never learnt how to mess with variables, heres a quick crash course [some may seem dumb but bear with me]:
+Letting m,n be any number, and x,y variables:
+
+1:      x = x  (Everything is equal to itself)
+2:      n*x = nx  (You may skip over multiplication signs)
+3:      x*y = xy  (You may skip over multiplication signs)
+4:      xx = x²  (You may use exponents)
+5:      -1x = -x (You may remove the one in multiplying)
+
+Those are the most basic rules, now, onto some harder stuff:
+[/left]
+
+Equations
+[left]
+The first thing people think when using variables, basically, you have something equal to something [obviously] and you gotta find what letters make it actually work.
+We have multiple ways of listing the solutions, but in here we will use a set, S, to list them all, and x',x'', etc for individual solutions, for examples:
+
+1:      2x = 6,  S={3},  x' = 3
+
+2:      x² = x,  S={-1,1},  x' = -1, x'' = 1  
+
+For general equations, the first step is to separate the letters from the numbers, using cancelations [i.e. if you do +3 then -3, you are back at the start], reminding that if you do the same thing on both sides, it stays equal, for example:
+
+3:    2x+4 = 3x-3            (-4, to remove the +4 on the left)
+      2x = 3x-3-4 = 3x-7     (-3x, to remove the 3x on the far right)
+      2x-3x = -x = -7        (/-1 to remove the -1 on both sides)
+      x = 7                  S={7}
+
+4:    2x-10 = x-5            (+10, to remove the -10 on the left)
+      2x = x-5+10 = x+5     (-x, to remove the x on the far right)
+      2x-x = x = 5          (take just the two rightmost)
+      x = 5                 S={5}
+
+[/left]
+
+Equations may also have more then one variables, or appear in groups, both case require some more advanced tecniques, which mostly boils down to: if this is equal and that is equal then their (insert some calculation) must be equal.
+[left]
+
+5:    3x+2y = 5x     and     x+y = 4     (bring all x's to the left on the first)
+      3x-5x+2y = -2x+2y = 0     and     x+y = 4     (note the repeated 2's on the middle, we can factor it out)
+      2(-x+y) = 0     and     x+y = 4     (divide the left equation by 2)
+      -x+y = 0     and     x+y = 4      (now, we can take both equations, and add them together, we do it by summing left sies, and right sides)
+      { -x+y = 0 }+{ x+y = 3} = -x+y+x+y = 0+4       (simplify both sides)
+      2y = 4; y = 4/2; y = 2  (sped up some process, now, if y is 2, we can get any equation with y and x, and put y = 2)
+      x+y = 4   turns into  x+2 = 4; x = 4-2 = 2
+      Therefore:
+      x=2 and y=2; S={(2,2)}
+
+
+[/left]
+
+
+
+
+
+","11","12","13","14","15","16"
 ]
 ]
 var page := 0
@@ -326,4 +508,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	wa = Vector2(get_window().size[0]/1152.0,get_window().size[1]/648.0)
+
+
+	
 	pass

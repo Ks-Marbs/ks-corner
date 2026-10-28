@@ -23,6 +23,9 @@
 [ext_resource type="Script" uid="uid://dwqfnhjw3l75g" path="res://fl.gd" id="21_getpj"]
 [ext_resource type="Script" uid="uid://mi1cpmfmr5nf" path="res://static_body_2d_3.gd" id="22_ryguw"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hrcvg"]
+size = Vector2(690, 684)
+
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_hrcvg"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ryguw"]
@@ -77,6 +80,7 @@ Some main topics you need to understand:
 [/left]"
 horizontal_alignment = 1
 justification_flags = 195
+meta_underlined = false
 visible_characters_behavior = 1
 script = ExtResource("6_7mycd")
 
@@ -237,6 +241,33 @@ text = "Lavender's Home"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="3" type="ColorRect" parent="1Games" unique_id=823780905]
+self_modulate = Color(1, 1, 1, 0)
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+script = ExtResource("5_272bh")
+
+[node name="t" type="RichTextLabel" parent="1Games/3" unique_id=786916161]
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_top = 0.25
+offset_right = 90.0
+offset_bottom = 19.25
+scale = Vector2(3, 3)
+mouse_filter = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_4c57u")
+theme_override_font_sizes/normal_font_size = 8
+text = "AntCade"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="2Series" type="NinePatchRect" parent="." unique_id=1899935413]
 self_modulate = Color(1, 0, 0.5333333, 1)
 z_index = -5
@@ -266,6 +297,87 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
 theme_override_font_sizes/normal_font_size = 8
 text = "Series"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="0" type="ColorRect" parent="2Series" unique_id=1568514049]
+self_modulate = Color(1, 1, 1, 0)
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+script = ExtResource("5_272bh")
+
+[node name="t" type="RichTextLabel" parent="2Series/0" unique_id=1115248542]
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_top = 0.25
+offset_right = 90.0
+offset_bottom = 19.25
+scale = Vector2(3, 3)
+mouse_filter = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_4c57u")
+theme_override_font_sizes/normal_font_size = 8
+text = "The A. Marble Race"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="1" type="ColorRect" parent="2Series" unique_id=372325833]
+self_modulate = Color(1, 1, 1, 0)
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+script = ExtResource("5_272bh")
+
+[node name="t" type="RichTextLabel" parent="2Series/1" unique_id=100224162]
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_top = 0.25
+offset_right = 90.0
+offset_bottom = 19.25
+scale = Vector2(3, 3)
+mouse_filter = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_4c57u")
+theme_override_font_sizes/normal_font_size = 8
+text = "100 Lives"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="2" type="ColorRect" parent="2Series" unique_id=1569100771]
+self_modulate = Color(1, 1, 1, 0)
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+script = ExtResource("5_272bh")
+
+[node name="t" type="RichTextLabel" parent="2Series/2" unique_id=1908963026]
+z_index = -20
+z_as_relative = false
+layout_mode = 0
+offset_top = 0.25
+offset_right = 90.0
+offset_bottom = 19.25
+scale = Vector2(3, 3)
+mouse_filter = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_4c57u")
+theme_override_font_sizes/normal_font_size = 8
+text = "Algicosathlon"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -863,6 +975,12 @@ scroll_active = false
 scroll_following = true
 script = ExtResource("14_yaehf")
 
+[node name="Area2D" type="Area2D" parent="Calc" unique_id=1749394110]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Calc/Area2D" unique_id=1018028010]
+position = Vector2(335, 332)
+shape = SubResource("RectangleShape2D_hrcvg")
+
 [node name="calc_button" type="TextureButton" parent="." unique_id=1000026016]
 offset_left = 12.0
 offset_top = 584.0
@@ -916,8 +1034,16 @@ shape = SubResource("WorldBoundaryShape2D_hrcvg")
 [connection signal="mouse_exited" from="1Games/1" to="1Games/1" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="1Games/2" to="1Games/2" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="1Games/2" to="1Games/2" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="1Games/3" to="1Games/3" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="1Games/3" to="1Games/3" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="2Series" to="2Series" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="2Series" to="2Series" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="2Series/0" to="2Series/0" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="2Series/0" to="2Series/0" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="2Series/1" to="2Series/1" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="2Series/1" to="2Series/1" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="2Series/2" to="2Series/2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="2Series/2" to="2Series/2" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="3Math" to="3Math" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="3Math" to="3Math" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="Calc" to="Calc" method="_on_mouse_entered"]

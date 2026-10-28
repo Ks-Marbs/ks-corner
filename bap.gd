@@ -1,6 +1,7 @@
 extends NinePatchRect
 var mouse_on := false
 var clicks := 0
+
 func _on_mouse_entered() -> void:
 	Global.woosh = true
 	mouse_on = true

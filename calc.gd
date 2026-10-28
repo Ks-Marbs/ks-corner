@@ -26,4 +26,5 @@ func _process(delta: float) -> void:
 		position = get_global_mouse_position() + a
 	if not Input.is_action_pressed("click"):
 		d = false
+	$Area2D/CollisionShape2D.set_deferred("disabled", !Global.calc)
 	pass
