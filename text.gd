@@ -1,5 +1,6 @@
 extends RichTextLabel
-var speed := 1
+
+
 var k:= 0.0
 var bo = false
 # Called when the node enters the scene tree for the first time.
@@ -38,8 +39,13 @@ func _on_meta_clicked(meta: Variant) -> void:
 				$audio.stream = load("res://images/pt"+str(randi_range(1,4))+".mp3")
 				$audio.play()
 			"c":
-				if  int(str(meta)[2]+str(meta)[3]) < 10:
-					Global.page = int(str(meta)[2]+str(meta)[3])
+				match str(meta)[2]:
+					"g":
+						Global.page = int(str(meta)[3]+str(meta)[4])+3
+					"s":
+						Global.page = int(str(meta)[3]+str(meta)[4])+Global.am1+3
+					"m":
+						Global.page = int(str(meta)[3]+str(meta)[4])+Global.am1+Global.am2+3
 			"d":
 				Global.lav = true
 	else :OS.shell_open(str(meta))

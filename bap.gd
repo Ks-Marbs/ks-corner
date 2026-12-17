@@ -18,7 +18,7 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	position = Vector2.ZERO
 	if !(OS.has_feature("web_android") or OS.has_feature("web_ios")):
 		$RichTextLabel.scale = Vector2(Global.wa[0] * 4,Global.wa[0] * 4)
@@ -26,7 +26,7 @@ func _process(delta: float) -> void:
 		size = Vector2(320*Global.wa[0],60)
 	else:
 		scale = Vector2.ONE * 4
-		size = Vector2(get_window().size[0]/4-int(str(self.name)[0])-60,60)
+		size = Vector2(get_window().size[0]/4.0-int(str(self.name)[0])-60,60)
 		$RichTextLabel.scale = Vector2(4,4)
 		$RichTextLabel.position = Vector2(size[0]/2-90,0)
 	if mouse_on and Input.is_action_just_pressed("click"):

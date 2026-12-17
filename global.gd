@@ -70,7 +70,7 @@ Contact me:
 
 [table=3,center,center]
 [cell]
-[b][url=1c04]Room Sokoban[/url][/b]
+[b][url=1cg01]Room Sokoban[/url][/b]
 This was my first Godot game!
 It's a simple Sokoban game
 with some extra mechanics.
@@ -85,7 +85,7 @@ Play here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://ks-mar
 [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1c05]Unnamed Rhythm Game[/url][/b]
+[b][url=1cg02]Unnamed Rhythm Game[/url][/b]
 Not so simple Rhythm game, 
 also made in Godot!
 Currently in progress
@@ -93,7 +93,7 @@ Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://githu
 [/cell]
 
 [cell]
-[b][url=1c06]Lavender\'s Home[/url][/b]
+[b][url=1cg03]Lavender\'s Home[/url][/b]
 Collab with Seni foxy!
 It comes with lore, ooooh~
 Updates whenever people unlock updates
@@ -109,7 +109,7 @@ Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://githu
 [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1c07]AntCade[/url][/b]
+[b][url=1cg04]AntCade[/url][/b]
 Made for the Jame Gam Game Jam
 Team of 5 brazilians 
 everything's in Godot!
@@ -127,7 +127,7 @@ Play here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://renan-
 
 [table=1,center,center]
 [cell]
-[b][url=1c08]The amazing marble race[/url][/b]
+[b][url=1cs01]The amazing marble race[/url][/b]
 First ever series 
 (and only one i actually completed, oof)
 It's a marble race, thats it
@@ -142,7 +142,7 @@ S2:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/pl
 [cell]  [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1c09]100 Lives Marble Race[/url][/b]
+[b][url=1cs02]100 Lives Marble Race[/url][/b]
 Made like...4 years ago?
 Never completed it...
 Maybe I should one day
@@ -155,7 +155,7 @@ Watch here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtub
 [cell]  [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1c10]Algicosathlon[/url][/b]
+[b][url=1cs03]Algicosathlon[/url][/b]
 To be rebooted
 Its way too old T-T
 Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/playlist?list=PLaefg6KsKPQEZb6F5BPx3JUm7hd2vqbRj&si=P4TwMIcXRnNb7afV]Click me![/url][/color][/wave]
@@ -173,7 +173,7 @@ Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtu
 [b]Math is super cool, if you actually see what's happening and not just numbers![/b]
 Math can be divided into 5 main categories (mostly)
 
-[i]1 - [url=1c11]Algebra[/url][/i]
+[i]1 - [url=1cm01]Algebra[/url][/i]
 x,y,z,k,n,m,l, just a ton of letters
 it's the main backbone of math when it comes to proofs and writing, but it can be scary as it gets really abstract[left]		Main topics:
 	-Equations
@@ -184,7 +184,7 @@ it's the main backbone of math when it comes to proofs and writing, but it can b
 	-Means
 	-more to be added when we add it
 [/left]
-[i]2 - [url=1c12]Combinatorics[/url][/i]
+[i]2 - [url=1cm02]Combinatorics[/url][/i]
 Used for the number\'s most important job, Counting
 It is used to count stuff in groups and quickly[left]		Main topics:
 	-And & or rules
@@ -195,7 +195,7 @@ It is used to count stuff in groups and quickly[left]		Main topics:
 	-Game Theory
 	-more to be added when we add it
 [/left]
-[i]3 - [url=1c13]Geometry[/url][/i]
+[i]3 - [url=1cm03]Geometry[/url][/i]
 Super important for artists and CS people, uses a ton of infinites, and some consider it the base of math.[left]		Main topics:
 	-Points, Lines and Planes
 	-Angles
@@ -205,7 +205,7 @@ Super important for artists and CS people, uses a ton of infinites, and some con
 	-Trigonometry
 	-more to be added when we add it
 [/left]
-[i]4 - [url=1c14]Number Theory[/url][/i]
+[i]4 - [url=1cm04]Number Theory[/url][/i]
 Fractions dont exist here :0 Focuses on Naturals but sometimes there's Integers[left]		Main topics:
 	-Divisibility
 	-Primes and Composites
@@ -215,7 +215,7 @@ Fractions dont exist here :0 Focuses on Naturals but sometimes there's Integers[
 	-Euler's totient function
 	-more to be added when we add it
 [/left]
-[i]5 - [url=1c15]Logic[/url][/i]
+[i]5 - [url=1cm05]Logic[/url][/i]
 What do you mean math without numbers? We're doing math with statements now?[left]		Main topics:
 	-Propositions
 	-Not, And, Or, Xor
@@ -342,7 +342,7 @@ Soft, composed, and mostly helpful, only male in house [wave amp=25.0 freq=0.5 c
 
 We began his game after finding each other, as all 5 of us are Brazilian, so we wanted to make a smol team
 
-You are a smol ant [img=32em]res://images/ant.png[/img] on an arcade, and want to play their games!
+You are a smol ant [img=32em]res://images/ant.png[/img] called Lito on an arcade, and want to play their games!
 [left]
 		All minigames:
 
@@ -359,10 +359,31 @@ You are a smol ant [img=32em]res://images/ant.png[/img] on an arcade, and want t
 [/left]
 
 
-[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://ks-marbs.github.io/room_sokoban/]PLAY HERE![/url][/color][/wave]
+[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://renan-g.itch.io/antcade]PLAY HERE![/url][/color][/wave]
 
 Btw those are in-code names for the games 
 
+
+[img=360em]res://images/a1.png[/img]  [img=360em]res://images/a2.png[/img]  [img=360em]res://images/a3.png[/img]
+
+UPDATE: WE WON THE JAM!!!!!!! '(^^)'
+
+
+
+"
+,"[i]Eleven[/i]
+
+[b]This was my second game on a Game Jam![/b]
+
+Done by the same team as antcade, this is like a mini ultrakill, a test for 3d
+
+You are someone [img=32em]res://images/ant.png[/img] and you have 11 seconds to score points! Play your guitar into monsters and survive
+
+
+
+[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://hyuuwu.itch.io/eleven]PLAY HERE![/url][/color][/wave]
+
+This was kinda hard to code cuz its 3d and 3d is kinda mean sometimes, but we powered through!
 
 [img=360em]res://images/a1.png[/img]  [img=360em]res://images/a2.png[/img]  [img=360em]res://images/a3.png[/img]
 
