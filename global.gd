@@ -7,9 +7,9 @@ var wa:= Vector2.ONE
 var bo = false
 var calc := false
 var calc_m1 := ""
-var text:=[["[i] Hey! [/i] 
+var text:=[["[font_size=64] Hey! [/font_size] 
 
-[b] Welcome to Ks' Corner[/b] 
+[font_size=48] Welcome to Ks' Corner[/font_size] 
 
 
 This is my site/portifolio 
@@ -63,14 +63,14 @@ Contact me:
 
 
 ",
-"[i]Games[/i]
+"[font_size=64]Games[/font_size]
 
-[b]These are some of my games! 
-(might be demos)[/b]
+[font_size=48]These are some of my games! 
+(might be demos)[/font_size]
 
 [table=3,center,center]
 [cell]
-[b][url=1cg01]Room Sokoban[/url][/b]
+[font_size=48][url=1cg01]Room Sokoban[/url][/font_size]
 This was my first Godot game!
 It's a simple Sokoban game
 with some extra mechanics.
@@ -85,7 +85,7 @@ Play here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://ks-mar
 [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1cg02]Unnamed Rhythm Game[/url][/b]
+[font_size=48][url=1cg02]Unnamed Rhythm Game[/url][/font_size]
 Not so simple Rhythm game, 
 also made in Godot!
 Currently in progress
@@ -93,7 +93,7 @@ Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://githu
 [/cell]
 
 [cell]
-[b][url=1cg03]Lavender\'s Home[/url][/b]
+[font_size=48][url=1cg03]Lavender\'s Home[/url][/font_size]
 Collab with Seni foxy!
 It comes with lore, ooooh~
 Updates whenever people unlock updates
@@ -109,25 +109,37 @@ Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://githu
 [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1cg04]AntCade[/url][/b]
+[font_size=48][url=1cg04]AntCade[/url][/font_size]
 Made for the Jame Gam Game Jam
 Team of 5 brazilians 
 everything's in Godot!
 Play here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://renan-g.itch.io/antcade]Click me![/url][/color][/wave]
 [/cell]
 
+
+[cell]
+[font_size=48][url=1cg03]Eleven[/url][/font_size]
+Another game from our brazilian team!
+Demos here: [wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://hyuuwu.itch.io/eleven]Click me![/url][/color][/wave]
+[/cell]
+[cell]  [/cell]
+[cell]
+[img=256emx256em]res://images/11.png[/img]
+[/cell]
+
+
 [/table]
 
 ",
-"[i]Series[/i]
+"[font_size=64]Series[/font_size]
 
-[b]At the very start, I used to make series! 
-(some may be rebooted, who knows?)[/b]
+[font_size=48]At the very start, I used to make series! 
+(some may be rebooted, who knows?)[/font_size]
 
 
 [table=1,center,center]
 [cell]
-[b][url=1cs01]The amazing marble race[/url][/b]
+[font_size=48][url=1cs01]The amazing marble race[/url][/font_size]
 First ever series 
 (and only one i actually completed, oof)
 It's a marble race, thats it
@@ -142,7 +154,7 @@ S2:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/pl
 [cell]  [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1cs02]100 Lives Marble Race[/url][/b]
+[font_size=48][url=1cs02]100 Lives Marble Race[/url][/font_size]
 Made like...4 years ago?
 Never completed it...
 Maybe I should one day
@@ -155,7 +167,7 @@ Watch here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtub
 [cell]  [/cell]
 [cell]  [/cell]
 [cell]
-[b][url=1cs03]Algicosathlon[/url][/b]
+[font_size=48][url=1cs03]Algicosathlon[/url][/font_size]
 To be rebooted
 Its way too old T-T
 Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.com/playlist?list=PLaefg6KsKPQEZb6F5BPx3JUm7hd2vqbRj&si=P4TwMIcXRnNb7afV]Click me![/url][/color][/wave]
@@ -168,12 +180,12 @@ Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtu
 
 [/table]
 ",
-"[i]Math[/i]
+"[font_size=64]Math[/font_size]
 
-[b]Math is super cool, if you actually see what's happening and not just numbers![/b]
+[font_size=48]Math is super cool, if you actually see what's happening and not just numbers![/font_size]
 Math can be divided into 5 main categories (mostly)
 
-[i]1 - [url=1cm01]Algebra[/url][/i]
+[font_size=64]1 - [url=1cm01]Algebra[/url][/font_size]
 x,y,z,k,n,m,l, just a ton of letters
 it's the main backbone of math when it comes to proofs and writing, but it can be scary as it gets really abstract[left]		Main topics:
 	-Equations
@@ -184,7 +196,7 @@ it's the main backbone of math when it comes to proofs and writing, but it can b
 	-Means
 	-more to be added when we add it
 [/left]
-[i]2 - [url=1cm02]Combinatorics[/url][/i]
+[font_size=64]2 - [url=1cm02]Combinatorics[/url][/font_size]
 Used for the number\'s most important job, Counting
 It is used to count stuff in groups and quickly[left]		Main topics:
 	-And & or rules
@@ -195,7 +207,7 @@ It is used to count stuff in groups and quickly[left]		Main topics:
 	-Game Theory
 	-more to be added when we add it
 [/left]
-[i]3 - [url=1cm03]Geometry[/url][/i]
+[font_size=64]3 - [url=1cm03]Geometry[/url][/font_size]
 Super important for artists and CS people, uses a ton of infinites, and some consider it the base of math.[left]		Main topics:
 	-Points, Lines and Planes
 	-Angles
@@ -205,7 +217,7 @@ Super important for artists and CS people, uses a ton of infinites, and some con
 	-Trigonometry
 	-more to be added when we add it
 [/left]
-[i]4 - [url=1cm04]Number Theory[/url][/i]
+[font_size=64]4 - [url=1cm04]Number Theory[/url][/font_size]
 Fractions dont exist here :0 Focuses on Naturals but sometimes there's Integers[left]		Main topics:
 	-Divisibility
 	-Primes and Composites
@@ -215,7 +227,7 @@ Fractions dont exist here :0 Focuses on Naturals but sometimes there's Integers[
 	-Euler's totient function
 	-more to be added when we add it
 [/left]
-[i]5 - [url=1cm05]Logic[/url][/i]
+[font_size=64]5 - [url=1cm05]Logic[/url][/font_size]
 What do you mean math without numbers? We're doing math with statements now?[left]		Main topics:
 	-Propositions
 	-Not, And, Or, Xor
@@ -229,9 +241,9 @@ What do you mean math without numbers? We're doing math with statements now?[lef
 
 
 ",
-"[i]Room Sokoban[/i]
+"[font_size=64]Room Sokoban[/font_size]
 
-[b]This was my first game ever![/b]
+[font_size=48]This was my first game ever![/font_size]
 
 Well, about developing this game, the idea was for it to be a test for [url=1c06]Lavender's Home[/url], I wanted it to have a fully working sokoban-style movement, the images were edited from Lav's home by me.
 
@@ -265,9 +277,9 @@ Can someone teach me how to make an article T-T
 
 
 ",
-"[i]Unnamed Rhythm Game[/i]
+"[font_size=64]Unnamed Rhythm Game[/font_size]
 
-[b]RHYTHM GAME! RHYTHM GAME! RHYTHM GAME![/b]
+[font_size=48]RHYTHM GAME! RHYTHM GAME! RHYTHM GAME![/font_size]
 
 [img=512em]res://images/rhyt.png[/img]
 
@@ -302,9 +314,9 @@ Made this purely for my love for rhythm games, and rhythm game artists! Some ins
 
 
 ",
-"[i]Lavender'[wave amp=25.0 freq=0.5 connected=0]s[/wave] Home[/i]
+"[font_size=64]Lavender'[wave amp=25.0 freq=0.5 connected=0]s[/wave] Home[/font_size]
 
-[b]Fun f[wave amp=25.0 freq=0.5 connected=0]a[/wave]ct: [url=1d][color=C491FF]Lavender[/color][/url] exists[/b]
+[font_size=48]Fun f[wave amp=25.0 freq=0.5 connected=0]a[/wave]ct: [url=1d][color=C491FF]Lavender[/color][/url] exists[/font_size]
 
 This game is being done with [url=https://www.youtube.com/@senifoxy]Seni [wave amp=25.0 freq=0.5 connected=0]F[/wave]oxy[/url] [img=64em]res://images/sen.png[/img]
 
@@ -336,9 +348,9 @@ Soft, composed, and mostly helpful, only male in house [wave amp=25.0 freq=0.5 c
 
 "
 
-,"[i]AntCade[/i]
+,"[font_size=64]AntCade[/font_size]
 
-[b]This was my first game on a Game Jam![/b]
+[font_size=48]This was my first game on a Game Jam![/font_size]
 
 We began his game after finding each other, as all 5 of us are Brazilian, so we wanted to make a smol team
 
@@ -371,13 +383,13 @@ UPDATE: WE WON THE JAM!!!!!!! '(^^)'
 
 
 "
-,"[i]Eleven[/i]
+,"[font_size=64]Eleven[/font_size]
 
-[b]This was my second game on a Game Jam![/b]
+[font_size=48]This was my second game on a Game Jam![/font_size]
 
 Done by the same team as antcade, this is like a mini ultrakill, a test for 3d
 
-You are someone [img=32em]res://images/ant.png[/img] and you have 11 seconds to score points! Play your guitar into monsters and survive
+You are someone ([img=32em]res://images/ant.png[/img]?!) and you have 11 seconds to score points! Play your guitar into monsters and survive
 
 
 
@@ -385,13 +397,15 @@ You are someone [img=32em]res://images/ant.png[/img] and you have 11 seconds to 
 
 This was kinda hard to code cuz its 3d and 3d is kinda mean sometimes, but we powered through!
 
-[img=360em]res://images/a1.png[/img]  [img=360em]res://images/a2.png[/img]  [img=360em]res://images/a3.png[/img]
+[img=360em]res://images/11.png[/img]
+
+
 
 
 "
-,"[i]The Amazing Marble Race[/i]
+,"[font_size=64]The Amazing Marble Race[/font_size]
 
-[b]Oh dear this is so old[/b]
+[font_size=48]Oh dear this is so old[/font_size]
 
 This was my first ever series, mae due to my love for Marble Races, surprisingly, was also when I began to learn about coding, as Algodoo has a simple thyme based language
 
@@ -408,9 +422,9 @@ Season 2:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtube.
 
 
 
-","[i]100 Lives Marble Race[/i]
+","[font_size=64]100 Lives Marble Race[/font_size]
 
-[b]Unfinished[/b]
+[font_size=48]Unfinished[/font_size]
 
 
 This was made like, 4 years ago, when a collab among algotubers was made
@@ -429,9 +443,9 @@ Watch here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtub
 
 
 
-","[i]Algicosathlon[/i]
+","[font_size=64]Algicosathlon[/font_size]
 
-[b]To be rebooted[/b]
+[font_size=48]To be rebooted[/font_size]
 
 It was supposed to have some lore and stuff, but honestly I was not ready for it at the time, I want to reboot it one day when I'm better at counting stories
 
@@ -449,9 +463,9 @@ Watch? here:[wave amp=20.0 freq=4.0 connected=0][color=0055AA][url=https://youtu
 
 
 
-","[i]Algebra[/i]
+","[font_size=64]Algebra[/font_size]
 
-[b]Welcome, to the land of letters![/b]
+[font_size=48]Welcome, to the land of letters![/font_size]
 
 Before we begin, let's understand why we use letters in math
 [left]
