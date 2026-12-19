@@ -46,7 +46,7 @@ This is a place for you! If you don't, you are still welcome!
 
 TL;DR:
 [left][ul]Name: Ks
-Age: 17
+Age: 18
 Nationality: Brazilian  [img=36emx36em]res://images/Brazil.png[/img]
 Interests: Math, Coding, Rhythm!
 Favourite animal: Dogz
