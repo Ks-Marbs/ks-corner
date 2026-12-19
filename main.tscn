@@ -23,6 +23,8 @@
 [ext_resource type="PackedScene" uid="uid://daex642g6vw68" path="res://lav.tscn" id="20_82xsv"]
 [ext_resource type="Script" uid="uid://dwqfnhjw3l75g" path="res://fl.gd" id="21_getpj"]
 [ext_resource type="Script" uid="uid://mi1cpmfmr5nf" path="res://static_body_2d_3.gd" id="22_ryguw"]
+[ext_resource type="Texture2D" uid="uid://bocqb0dcjoaeg" path="res://images/fai.png" id="24_1u8w0"]
+[ext_resource type="Script" uid="uid://cekawdau8n0xh" path="res://f__ai.gd" id="25_0odxb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hrcvg"]
 size = Vector2(690, 684)
@@ -1078,6 +1080,11 @@ script = ExtResource("22_ryguw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1065723520]
 shape = SubResource("WorldBoundaryShape2D_hrcvg")
+
+[node name="f- ai" type="Sprite2D" parent="." unique_id=145308919]
+scale = Vector2(0.06, 0.06)
+texture = ExtResource("24_1u8w0")
+script = ExtResource("25_0odxb")
 
 [connection signal="meta_clicked" from="text" to="text" method="_on_meta_clicked"]
 [connection signal="mouse_entered" from="0K\'" to="0K\'" method="_on_mouse_entered"]
