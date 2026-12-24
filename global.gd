@@ -13,7 +13,7 @@ var text:=[["[font_size=64] Hey! [/font_size]
 [font_size=48] Welcome to Ks' Corner[/font_size] 
 
 
-This is my site/portifolio 
+This is my site/portfolio 
 
 It's mostly a small collection of my projects and some of my interests! 
 
