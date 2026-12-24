@@ -1086,6 +1086,7 @@ texture_normal = ExtResource("26_a6jrf")
 script = ExtResource("26_lswn8")
 
 [node name="ColorRect" type="ColorRect" parent="set" unique_id=1234452781]
+visible = false
 z_as_relative = false
 layout_mode = 0
 offset_left = -6206.0
