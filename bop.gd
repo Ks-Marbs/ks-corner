@@ -29,7 +29,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	$RichTextLabel.scale = Vector2(Global.wa[0] * 4,Global.wa[0] * 4)
+	$RichTextLabel.scale = Vector2(Global.wa[0],Global.wa[0])
 	$RichTextLabel.position = Vector2(48*Global.wa[0],12.5/Global.wa[0]-12.5)
 	if !(OS.has_feature("web_android") or OS.has_feature("web_ios")):
 		size = Vector2(290.0*Global.wa[0],60.0)
@@ -71,7 +71,7 @@ func _process(delta: float) -> void:
 			position += (Vector2(0,int(str(self.name)[0]))*240 - position)/15.0
 		else:
 			position += (Vector2(0,-800) - position)/15.0
-		$RichTextLabel.scale = Vector2(4,4)
+		$RichTextLabel.scale = Vector2(1,1)
 		$RichTextLabel.position = Vector2(size[0]/2-90,0)
 	if !Global.woosh: on = false
 	else:
@@ -83,6 +83,15 @@ func _process(delta: float) -> void:
 			for i in range(1,get_child_count()):
 				if get_child(i).mouse_on: a = false
 			if a:Global.page = int(str(self.name)[0])
+			match Global.page:
+				0:
+					Global.color = Color(0.97, 0.695, 0.0, 1.0)
+				1:
+					Global.color =Color(0.887, 0.15, 1.0, 1.0)
+				2:
+					Global.color = Color(1.0, 0.0, 0.533)
+				3:
+					Global.color = Color(0.333, 0.0, 0.57, 1.0)
 			
 	if position > last_pos and mouse_on:
 		$RichTextLabel.modulate = Color(0.22, 0.22, 0.22, 1.0)

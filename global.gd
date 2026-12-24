@@ -7,6 +7,7 @@ var wa:= Vector2.ONE
 var bo = false
 var calc := false
 var calc_m1 := ""
+var color = Color(0.97, 0.695, 0.0, 1.0)
 var text:=[["[font_size=64] Hey! [/font_size] 
 
 [font_size=48] Welcome to Ks' Corner[/font_size] 

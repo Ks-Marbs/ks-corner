@@ -15,7 +15,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	$t.scale = Vector2(Global.wa[0] * 3,Global.wa[0] * 3)
+	$t.scale = Vector2(Global.wa[0],Global.wa[0])
 	$t.position = Vector2(-4.0/Global.wa[0],0)
 	if not (OS.has_feature("web_android") or OS.has_feature("web_ios")):
 		if position.y > 60*int(self.name)*Global.wa[0]+30:
@@ -24,16 +24,19 @@ func _process(delta: float) -> void:
 					if Input.is_action_just_pressed("click") and mouse_on:
 						Global.woosh = false
 						Global.bo = true
+						Global.color =Color(0.887, 0.15, 1.0, 1.0)
 						Global.page = int(str(self.name)[0])+4
 				"2":
 					if Input.is_action_just_pressed("click") and mouse_on:
 						Global.woosh = false
 						Global.bo = true
+						Global.color = Color(1.0, 0.0, 0.533)
 						Global.page = int(str(self.name)[0])+4+Global.am1
 				"3":
 					if Input.is_action_just_pressed("click") and mouse_on:
 						Global.woosh = false
 						Global.bo = true
+						Global.color = Color(0.333, 0.0, 0.57, 1.0)
 						Global.page = int(str(self.name)[0])+4+Global.am1+Global.am2
 	else: queue_free()
 	pass

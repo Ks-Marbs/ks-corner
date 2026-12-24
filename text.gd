@@ -1,16 +1,13 @@
 extends RichTextLabel
 
-
 var k:= 0.0
 var bo = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-
 	if Global.bo:
 		if get_v_scroll_bar().value > 4: get_v_scroll_bar().value -= get_v_scroll_bar().value/4
 		else: get_v_scroll_bar().value = 0; Global.bo = false
@@ -42,9 +39,12 @@ func _on_meta_clicked(meta: Variant) -> void:
 				match str(meta)[2]:
 					"g":
 						Global.page = int(str(meta)[3]+str(meta)[4])+3
+						Global.color = Color(0.887, 0.15, 1.0, 1.0)
 					"s":
 						Global.page = int(str(meta)[3]+str(meta)[4])+Global.am1+3
+						Global.color = Color(1.0, 0.0, 0.533)
 					"m":
+						Global.color = Color(0.333, 0.0, 0.57, 1.0)
 						Global.page = int(str(meta)[3]+str(meta)[4])+Global.am1+Global.am2+3
 			"d":
 				Global.lav = true

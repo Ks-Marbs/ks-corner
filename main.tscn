@@ -25,6 +25,8 @@
 [ext_resource type="Script" uid="uid://mi1cpmfmr5nf" path="res://static_body_2d_3.gd" id="22_ryguw"]
 [ext_resource type="Texture2D" uid="uid://bocqb0dcjoaeg" path="res://images/fai.png" id="24_1u8w0"]
 [ext_resource type="Script" uid="uid://cekawdau8n0xh" path="res://f__ai.gd" id="25_0odxb"]
+[ext_resource type="Texture2D" uid="uid://bqitllx6lkae" path="res://images/buxs.png" id="26_a6jrf"]
+[ext_resource type="Script" uid="uid://bk73hcua3jme2" path="res://set.gd" id="26_lswn8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hrcvg"]
 size = Vector2(690, 684)
@@ -123,13 +125,12 @@ script = ExtResource("2_lquwl")
 [node name="RichTextLabel" type="RichTextLabel" parent="0K\'" unique_id=1446314761]
 layout_mode = 0
 offset_left = 60.0
-offset_right = 108.0
-offset_bottom = 14.25
-scale = Vector2(4, 4)
+offset_right = 260.75
+offset_bottom = 55.75
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 32
 text = "Ks' Corner"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -153,13 +154,12 @@ script = ExtResource("3_1bvp3")
 [node name="RichTextLabel" type="RichTextLabel" parent="1Games" unique_id=1915046558]
 layout_mode = 0
 offset_left = 48.0
-offset_right = 95.25
-offset_bottom = 14.25
-scale = Vector2(4, 4)
+offset_right = 263.0
+offset_bottom = 59.0
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 32
 text = "Games"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -180,13 +180,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "Room Sokoban"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -207,13 +206,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "Unn. Rhythm Game"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -234,13 +232,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "Lavender's Home"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -261,13 +258,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "AntCade"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -288,13 +284,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "Eleven"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -320,13 +315,12 @@ script = ExtResource("3_1bvp3")
 layout_mode = 0
 offset_left = 49.0
 offset_top = 0.25
-offset_right = 96.25
-offset_bottom = 14.5
-scale = Vector2(4, 4)
+offset_right = 264.0
+offset_bottom = 59.0
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 32
 text = "Series"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -347,13 +341,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "The A. Marble Race"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -374,13 +367,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "100 Lives"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -401,13 +393,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "Algicosathlon"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -431,13 +422,12 @@ script = ExtResource("3_1bvp3")
 layout_mode = 0
 offset_left = 45.0
 offset_top = 0.25
-offset_right = 92.25
-offset_bottom = 14.5
-scale = Vector2(4, 4)
+offset_right = 259.0
+offset_bottom = 57.0
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 32
 text = "Math"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -458,13 +448,12 @@ z_index = -20
 z_as_relative = false
 layout_mode = 0
 offset_top = 0.25
-offset_right = 90.0
-offset_bottom = 19.25
-scale = Vector2(3, 3)
+offset_right = 270.0
+offset_bottom = 57.25
 mouse_filter = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("1_4c57u")
-theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/normal_font_size = 24
 text = "Algebra"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -1086,6 +1075,57 @@ scale = Vector2(0.06, 0.06)
 texture = ExtResource("24_1u8w0")
 script = ExtResource("25_0odxb")
 
+[node name="set" type="TextureButton" parent="." unique_id=1976286376]
+z_index = 1000
+z_as_relative = false
+offset_left = 1056.0
+offset_top = 83.0
+offset_right = 1110.0
+offset_bottom = 137.0
+texture_normal = ExtResource("26_a6jrf")
+script = ExtResource("26_lswn8")
+
+[node name="ColorRect" type="ColorRect" parent="set" unique_id=1234452781]
+z_as_relative = false
+layout_mode = 0
+offset_left = -1209.0
+offset_top = -211.0
+offset_right = 945.0
+offset_bottom = 1247.0
+mouse_filter = 2
+color = Color(0.0627451, 0.0627451, 0.0627451, 0.90588236)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="set/ColorRect" unique_id=1768674383]
+layout_mode = 0
+offset_left = 175.0
+offset_top = 234.0
+offset_right = 575.0
+offset_bottom = 279.0
+theme = ExtResource("1_4c57u")
+theme_override_font_sizes/normal_font_size = 30
+text = "Easy to read font"
+
+[node name="set" type="RichTextLabel" parent="set/ColorRect" unique_id=30747572]
+layout_mode = 0
+offset_left = 175.0
+offset_top = 234.0
+offset_right = 885.0
+offset_bottom = 378.0
+theme = ExtResource("1_4c57u")
+theme_override_font_sizes/normal_font_size = 60
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="CheckButton" type="CheckButton" parent="set/ColorRect" unique_id=1285044620]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 229.0
+offset_right = 432.0
+offset_bottom = 253.0
+scale = Vector2(3, 3)
+theme_override_font_sizes/font_size = 35
+vertical_icon_alignment = 0
+
 [connection signal="meta_clicked" from="text" to="text" method="_on_meta_clicked"]
 [connection signal="mouse_entered" from="0K\'" to="0K\'" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="0K\'" to="0K\'" method="_on_mouse_exited"]
@@ -1115,3 +1155,6 @@ script = ExtResource("25_0odxb")
 [connection signal="mouse_exited" from="3Math/0" to="3Math/0" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="Calc" to="Calc" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Calc" to="Calc" method="_on_mouse_exited"]
+[connection signal="pressed" from="set" to="set" method="_on_pressed"]
+[connection signal="pressed" from="set/ColorRect/CheckButton" to="set" method="_on_check_button_pressed"]
+[connection signal="toggled" from="set/ColorRect/CheckButton" to="set" method="_on_check_button_toggled"]
