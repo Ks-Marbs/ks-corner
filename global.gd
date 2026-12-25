@@ -26,7 +26,8 @@ Made in Godot [img=36emx36em]res://icon.svg[/img]
 How to use the site:
 There's three parts: Games, Series and Math
 On them, you'll see a list and a small explanation, you may click a title for a full page, it will load if such page exists
-On PC, there are some easter eggs around some pages, find them by hovering your mouse (They work on phone but are impossible to find unless you know how)
+On PC, there are some easter eggs around some pages, find them by hovering your mouse 
+(They work on phone but are impossible to find unless you know how)
 
 
 
@@ -34,7 +35,7 @@ About me:
 
 My name is Ks! Well, my internet name is Ks
 
-I'm currently 17, was born and live in [url=1b]Brazil[/url], and am fluent in both Portuguese and English.
+I'm currently 18, was born and live in [url=1b]Brazil[/url], and am fluent in both Portuguese and English.
 
 I always wanted to show people some of my interests and projects and kewl stuff that may come, so I made this website, without knowing a single bit of HTML.
 
@@ -52,6 +53,8 @@ Nationality: Brazilian  [img=36emx36em]res://images/Brazil.png[/img]
 Interests: Math, Coding, Rhythm!
 Favourite animal: Dogz
 Current favourite song: [url=https://www.youtube.com/watch?v=GaqDu16Rfe4&list=RDGaqDu16Rfe4]Mirror[/url]
+Current projects: Ks' Corner, U.R.G, Lav's Home.
+Currently helping at: Shredder, Voyage, Make the desk.
 [/ul][/left]
 
 Contact me:
@@ -302,6 +305,8 @@ Made this purely for my love for rhythm games, and rhythm game artists! Some ins
 	-[img=64em]res://images/ques.jpg[/img] ? and [img=64em]res://images/eps.jpg[/img] ε by [url=https://artifyber.xyz]Artifyber[/url] 
 	
 	-[img=64em]res://images/frac.jpg[/img] FRACTURED//ANOMALY by [url=https://fireentity.space]Fireentity[/url]
+	
+	-[img=64em]res://images/TERA.jpg[/img] TERA-1/0 by [url=https://cametek.jp]Cametek[/url]
 [/left]
 
 
